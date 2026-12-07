@@ -119,6 +119,10 @@
 	status = MEM_HYP_STITCH_STATUS;
 };
 
+&ensemble_cpufreq {
+	status = CPUFREQ_STATUS;
+};
+
 &utimer {
 	status = UTIMER0_STATUS;
 };

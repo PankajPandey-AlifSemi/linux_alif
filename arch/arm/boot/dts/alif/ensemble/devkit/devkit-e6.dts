@@ -131,6 +131,10 @@
 	status = UTIMER0_STATUS;
 };
 
+&ensemble_cpufreq {
+	status = CPUFREQ_STATUS;
+};
+
 &gpu2d {
 	status = DAVE_2D_STATUS;
 };
